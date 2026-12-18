@@ -1,160 +1,536 @@
 [[JpegTurbo]]
 arch = "aarch64"
-git-tree-sha1 = "f4c6b49eff6d939b8a24ca491435a5dd8f89902f"
+git-tree-sha1 = "d0f3f67502fd6dec1b6672a975062964870930b1"
 os = "macos"
+os_version = "20.0.0"
 
     [[JpegTurbo.download]]
-    sha256 = "3fc6497ef3fd6eb7e5abf50d12a58e75ab529c47549eb1de97c8681cfb340088"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "8d6f9403419d84212f3093c3e5426a58803216a3c46560c6f252084204c0079f"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.aarch64-apple-darwin20.tar.gz"
 [[JpegTurbo]]
 arch = "aarch64"
-git-tree-sha1 = "a1f83520367f9baedf8041f7164095580cae28bf"
+git-tree-sha1 = "794433c1f1fffad4fec557261f6f5a59cbe3db01"
 libc = "glibc"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "fcfb1b2fcb0603c001664de4ac3afe033397f03b5e9668351f02b8128bb57e25"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "9e872355e199a83ff45948a220f8c45992ba92e3cfc0db50eccf34cf5f617b39"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.aarch64-linux-gnu.tar.gz"
 [[JpegTurbo]]
 arch = "aarch64"
-git-tree-sha1 = "bf56d189178d94ceb9c5e23190528723cec71b52"
+git-tree-sha1 = "62df97f4272904c871441ac67d539409864ca630"
 libc = "musl"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "73ef5737605ea91b8a3a159a2d33d572faf62b6a5a43d5448812efb332efb3ae"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.aarch64-linux-musl.tar.gz"
+    sha256 = "f3b96e5dc80b92f7856a46c913a4a3f45e2be16a2d4706a3007b76625e61c85d"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.aarch64-linux-musl.tar.gz"
 [[JpegTurbo]]
 arch = "aarch64"
-git-tree-sha1 = "ad5a6309d841ccd8e08e60866318dbf65f4b6ca8"
+git-tree-sha1 = "e293bcb45e6d874966eb52d46023b4ac739e9ecf"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[JpegTurbo.download]]
-    sha256 = "b6afd135a60ce6568d991ba034d371a2fcdd363184d815a9b9d5145fc056e2b8"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "0da3413d43171a5f37bb94a5e6f75948216ee03f59ec406c91edbac030fd0305"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.aarch64-unknown-freebsd14.1.tar.gz"
 [[JpegTurbo]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "73eb2b736ce2f589bb710f1d5bcb4bc47b1668c1"
+git-tree-sha1 = "7d9f46906f19bdaad6b93ec1b7dd7ba979ec8975"
 libc = "glibc"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "e7d34506fc21f63baa521008b0b8011726384b0015967010b80b56b8ded75a9c"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "79205eb7fe052638148b74c5c022aae872ffe1af49a8f9950b0083d250ace978"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.armv6l-linux-gnueabihf.tar.gz"
 [[JpegTurbo]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "3418712aaa4a421edf4721b35dd852e936a5f5f7"
+git-tree-sha1 = "b4f31d70a6b783b5e687cbdb342c4f062f69bc87"
 libc = "musl"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "9236239a5068951cff2bfa15dbea29f4fe6b70eff6a9bdad838437c25f217778"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "e360b970d9ec162340fde45b812c665a6294d0dafeb3eb2d77099ec57d7d0b31"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.armv6l-linux-musleabihf.tar.gz"
 [[JpegTurbo]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "a67d274f9eef969e37d90395ebb5629cae52d1a6"
+git-tree-sha1 = "59f9161c436a1db7cc5f86558fe823dde7b0e4b0"
 libc = "glibc"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "f69c9eff83411b59156ef7ccb188a6fe56d43308debe46ea7731553bbbec0064"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "456879e48a7af1899898d9a2db6b08630e03b0a8b120c1ff5c99e948e706f29d"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.armv7l-linux-gnueabihf.tar.gz"
 [[JpegTurbo]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "c848393dfe80c12e3657fe7fece60e9e3a7641b1"
+git-tree-sha1 = "4070e9c2e7056e5ddb095951cd29490cc2759660"
 libc = "musl"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "e842ea7d1775bd2d562a96141cf2035ef2efc6c496939f83bc16455c49c47391"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "4fca93b617e5b4f8fe1728cc5a657ff8ab4d16665cf3011df118516aa508522b"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.armv7l-linux-musleabihf.tar.gz"
 [[JpegTurbo]]
 arch = "i686"
-git-tree-sha1 = "25b3fcde482ba6149e2b188bbc2aa0620dbc2642"
+git-tree-sha1 = "57951f2f32cd71a54e173b6fd415acc90364d03f"
 libc = "glibc"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "0b1b4f6131ae709c4a6340538d5796a19c49b9e87dce5db27114e6dea9855352"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.i686-linux-gnu.tar.gz"
+    sha256 = "158e7202ecaa50ba0ac2c19401fcfecaa820bbe8581974180bf7c1e30c7eb927"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.i686-linux-gnu.tar.gz"
 [[JpegTurbo]]
 arch = "i686"
-git-tree-sha1 = "bf1046ad9829561bc1d086c0f3577041dd6439d5"
+git-tree-sha1 = "058b1938729756ba57af78d374b47f1a895dafe6"
 libc = "musl"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "8728ec55ac29e12faf16fbbc6da9dea571babd4ffa08650f31a338c7544a0715"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.i686-linux-musl.tar.gz"
+    sha256 = "bb6df80067da6b80bcd0b4206b31bcd587904391586241369bb91f06e1b6e31c"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.i686-linux-musl.tar.gz"
 [[JpegTurbo]]
 arch = "i686"
-git-tree-sha1 = "da45b98ede2f6c91c3e7508ebec845b0625e1e0a"
+git-tree-sha1 = "f4b5780cd2bee9819c269b7fc3983ce1cb414721"
+libc = "msvcrt"
 os = "windows"
 
     [[JpegTurbo.download]]
-    sha256 = "a9c0fa2b0056ca9fefd80a6ca4bab70f3f23e888bfa240f53372f95a82a95d5e"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.i686-w64-mingw32.tar.gz"
+    sha256 = "831ba94f99d668b5ced28e47954abbc4d72a44d344efd080cdde5b578e619bb8"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.i686-w64-mingw32.tar.gz"
 [[JpegTurbo]]
 arch = "powerpc64le"
-git-tree-sha1 = "7df3f44159e5558bcde003e08219ebf341fd8d01"
+git-tree-sha1 = "7feaecb5648c6735b9852b8e25eb479b84b8da0d"
 libc = "glibc"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "55e6818eb34e6beb4480377a71b73f29449e487fbaca004241b7549e1e6f145b"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "a31efc6d43c1a0ce4bbf22d78ab4205489fd438b27f4847a3863f0d6e1e06b23"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.powerpc64le-linux-gnu.tar.gz"
 [[JpegTurbo]]
 arch = "riscv64"
-git-tree-sha1 = "edbb0e9b32e340538a70fc8e88c92191bf99d565"
+git-tree-sha1 = "70c6c1fe631e199f3d20c3913bf12257258139d2"
 libc = "glibc"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "e62c1503e8407984775b23fecdfb4bdc5b78da4242b1a9b3fa7f41e78c28e707"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.riscv64-linux-gnu.tar.gz"
+    sha256 = "990c9dbdf62d65c3d0dd75b00e8ce8b438c5d313bd7530d3d5b056e7a1725d41"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.riscv64-linux-gnu.tar.gz"
 [[JpegTurbo]]
 arch = "x86_64"
-git-tree-sha1 = "9833425ce51df7cdd670c89140d23d924433801e"
+git-tree-sha1 = "c589a3630e6b40a73e97085745463698683ad2c2"
 os = "macos"
+os_version = "14.0.0"
 
     [[JpegTurbo.download]]
-    sha256 = "546bb9450dc1f8261335cabe3a5b0b1b2535888b0c2126ce465bb6b050fe3415"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "d96c0a0fa74aad5fa83a108d5f65a537ff3001079fe80c7d8ae2119756473dcf"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.x86_64-apple-darwin14.tar.gz"
 [[JpegTurbo]]
 arch = "x86_64"
-git-tree-sha1 = "9698294d70a8cad562434a93f1ac5f591deb2af8"
+git-tree-sha1 = "5c77c7476bbdfa0aa37291b0c33d6b94b4da5562"
 libc = "glibc"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "3698a6609182c455ad6cb2ae73b14a26316fb26c2b5ba63a0398161a3cbc939d"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "ea8b135bd5319c2e8456af94fee2639c1734e115bef247060f8024fd439f1f39"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.x86_64-linux-gnu.tar.gz"
 [[JpegTurbo]]
 arch = "x86_64"
-git-tree-sha1 = "8ec8567e0a907e90f3d6b1b887597a0ea2dcac5b"
+git-tree-sha1 = "0825be463941ae9dab215c0e2f3d98a2547b365e"
 libc = "musl"
 os = "linux"
 
     [[JpegTurbo.download]]
-    sha256 = "30d987557c786234f13e02f001c52c51bfc336b297ba17b61370b522c31750bf"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.x86_64-linux-musl.tar.gz"
+    sha256 = "e6b6eb2c5cf6c7aeac065b2b3121943615c4daec533968e31f10f3cfe182f665"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.x86_64-linux-musl.tar.gz"
 [[JpegTurbo]]
 arch = "x86_64"
-git-tree-sha1 = "241403921d1054510b3cb235b15915ae9a9b2546"
+git-tree-sha1 = "28b6eca5138353d5d49bc74e703f89da7b64da9f"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[JpegTurbo.download]]
-    sha256 = "c83c03900b3931d87b062591cd442ec1fe9db3cd155d90df27153f6b5827c887"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "308397cab9c0a8e8b46c7eef8608258186eecbb4ef9c9f0e0e6238e15acbfe3c"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.x86_64-unknown-freebsd14.1.tar.gz"
 [[JpegTurbo]]
 arch = "x86_64"
-git-tree-sha1 = "60f71e0aa36e53ee2eb9ec70a50e65801f23d145"
+git-tree-sha1 = "6951c4badbc18cd85387b1a4ed6d82ed86290625"
+libc = "msvcrt"
 os = "windows"
 
     [[JpegTurbo.download]]
-    sha256 = "3cf88307ab6cda3eae93d18e7144d299b5a60fb71ee9941e325757899302f4b5"
-    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.1+0/JpegTurbo.v3.2.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "8a3a9d190cbc420b118bb1d86da15624514c8a7415711e9368702af313033d5e"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo.v3.2.2.x86_64-w64-mingw32.tar.gz"
+
+[[JpegTurbo-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "18e95495b6a91438f280696d36e8efff49071eaf"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "7b39218858d3af251cd6b956cc91cc8a4e75929867796018a05e795ed87cdf31"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.aarch64-apple-darwin20.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "d3b75e7d57c28a3ac06996faddbae9b95b7401d0"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "654c73507b69de85c9ead0914cd977153c27513c837ae401d25363f37d2a37a7"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.aarch64-linux-gnu.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "c413718c70e7337af886be3597d32f3a92b61e59"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "65e4650943f468f4f8535baf5813129237acc7b2d62682c00f912bab2afcda02"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.aarch64-linux-musl.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "4a446f70cbf951b110860edb59db45df5e410878"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "d54d0ffe2b8fdeb9dafd3b83e9c6af319b8dfcf3f088062c8ab57c8ddb323ad4"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.aarch64-unknown-freebsd14.1.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "e8f16048bb7e5c9fa50022c9b16b857680536c45"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "5a3f0fed1c31db18027eb95be9392bee0c4a2b364a08de9dc3187d4fbed16093"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.armv6l-linux-gnueabihf.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "9e4ea505959cd41cd48aaa95a16232296acda6eb"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "60ea8ef71a335bed987f8b3cae5c8dc3e1d423a2d45c2da498acb0a4c44ff183"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.armv6l-linux-musleabihf.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "335af5b6e68aa3670882d70dd349df2452db522c"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "c6bb6da47d5d43b892e47c60adf6577e21e64c75c06a289000fb5ad5b26ca253"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.armv7l-linux-gnueabihf.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "6ff09839735d79802d4dfbc12df2e8592a53965b"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "24270bb33dc607196f59de197391f326e5dd60382bde6cab583a4a8b6e757798"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.armv7l-linux-musleabihf.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "i686"
+git-tree-sha1 = "6b526cc7f46e6523463ff425412296a058abb701"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "ac66b3bf89d291631d0838bcc9cb7539809b7ed8a30f12aff98ecf446303cd31"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.i686-linux-gnu.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "i686"
+git-tree-sha1 = "92d2966f56c43349a3a6d50f00fbe0e622fdd2ed"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "9e56afe2bd35657426d885084816e6ba15f1b5ee08f34acce0c859f3e3b6f86f"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.i686-linux-musl.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "i686"
+git-tree-sha1 = "b5bb8a2ba3dbec712aafd010936b9d6cb83fb638"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "842072cac1a9243794e929ff4c534fb92356bcd5fe66837ae96ef52881388f5d"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.i686-w64-mingw32.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "9cae38fbb24110d5fa90b498912e1ef58246189b"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "478bf1dcf39e36e50e165920dc0a6e9b93596b04263a4581394a381a0d3d1eef"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.powerpc64le-linux-gnu.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "riscv64"
+git-tree-sha1 = "4f89e1e3b73426904bbcaac4785ef54bd8d58743"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "6a1c87ff651d9940e8b86b59cc4b0f1e1871deff7b84c6aa3abcd3f70274d95e"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.riscv64-linux-gnu.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "40ae7628e091f25a656699b43307ec50f6676710"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "ab12f3c5773212ce5c5b397e543f8f020451b58ea629b9bcfcf74a7b69ecb55f"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.x86_64-apple-darwin14.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "6bc6b555302362d9c3b434a0e0a78cebe7acc0e4"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "c08b7d423d3b74a6e1235591a228ee4aab4b81b3a20170946d2c2111805d609f"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.x86_64-linux-gnu.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "b169d807ca34a748902ed4316d3f748b42be4c11"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "00bcda08521afd5bf93174e342f357b8e4d1061eac5e9dc045a0d78041f326b2"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.x86_64-linux-musl.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "b2e956f2afca0c46b7c3e6da49d73c4c091dc1cf"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "14a47ab83c6f142741107221a3697d451662daf10438b92a9805f6ee136da996"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.x86_64-unknown-freebsd14.1.tar.gz"
+[[JpegTurbo-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "578e877c54254b434355816f8c07fdde439df511"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[JpegTurbo-build_log.download]]
+    sha256 = "0bd4e69b93bcdb510910f9f49191539014785beb3656c30f6a9300c5bf7846b1"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-build_log.v3.2.2.x86_64-w64-mingw32.tar.gz"
+
+[[JpegTurbo-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "8c163556b3149a4d1b8766d7c2d258bccaf77dfd"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "f4873febec3ff3fefbf7d53cfcab5b6c6e37fffb53ec7e1ecfbafbffa3fe6cb8"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.aarch64-apple-darwin20.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "ade706332343388de6b4b0bdf0469611e5ed7c26"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "13d06b2bbd53e13d73b032da664330a4fc61a1165b5bb895ca4b1227eb72bcc5"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.aarch64-linux-gnu.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "5f43db190f0e79ef7ae1ab18f524e9d77609b25f"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "7c16e7e03e421700d748b16d9ea26135051176482e38f4d3a43cac2db6ddd3e6"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.aarch64-linux-musl.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "9be89ff7778c599e4e45729f816f4c4afa6fbdbd"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "b54a134b27220ea5591b7fe4c2e0c70a0bcd9f7a8b884356318b2221fda34658"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.aarch64-unknown-freebsd14.1.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "395c78d91515f729cb44cbd65089296e60c8e960"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "346d0b2f5a8e7a883c4bdeb54ad27caf8244fb51498ec79047f9bd5bb1d9c2dd"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.armv6l-linux-gnueabihf.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "9cf8c41dfd2a048b1eead07498362f5a37d36119"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "343cbe59e91bc202112261e40da9d375c880482e9f578246c2217beeac8ed503"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.armv6l-linux-musleabihf.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "8053d4830d79fcdde2a7270e97d1b02c3b3296cb"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "25423daf8804e4a4fb96c356cb0a772702331170632a5d3f1109b176d2c0e88c"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.armv7l-linux-gnueabihf.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "e45ea65ae083c1fe6e874ceda22f4704d3e01ed2"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "de341e20a633820169cd95778358330523a92863ba8e790fbbf7eda9abfca98f"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.armv7l-linux-musleabihf.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "i686"
+git-tree-sha1 = "b7ad8f7d2b73fd71ba74d248175d7608870559db"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "d07f19ebb20ae0b587347fd7c80d48e54cb52326d03385ab19bfa3423d244b5e"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.i686-linux-gnu.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "i686"
+git-tree-sha1 = "c24c8b75bc38beca50c677824caefa0328c5922e"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "4cfb59897957f5ee3cea7eb58f3a4dc83f2dcb9ebcfc0531d218ca65de4dd69f"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.i686-linux-musl.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "i686"
+git-tree-sha1 = "39a2b3bca6d633af72525fb6edb95334c2f230e8"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "fddc386d04e1f1067369c06a91b5389e45e5f4a98c1935b1601dc21b41c708d2"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.i686-w64-mingw32.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "d1d2cb5fdbbf82742bae5c2d24f4a9d7515abdfb"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "dda98afdebe203283cfec0cd761f4fd5ba9ad9bc4e9ae671fbb558abd752e854"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.powerpc64le-linux-gnu.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "riscv64"
+git-tree-sha1 = "f2819f56ef91ad905fa2c73984ace27e2f975d51"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "0cadfc25cf473fc807c3ce5e73a8e11f7a523c4afc7d50f6c457023fd1855be7"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.riscv64-linux-gnu.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "b9303d81d0370f850e8368dd59597cdb9dc80084"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "1a6c348b013fb7bc476ad182a312729269f2d2d08c66e08f3e0a5170c0346af4"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.x86_64-apple-darwin14.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "08a941864628c81cb914edc64c4c6ffc9d6bb79e"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "448dbf6cc57d07fdad03c6f81e3865ac0df781082c70be18a71c8901e743ed3a"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.x86_64-linux-gnu.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "ca82c8e7fd8d9530a64d18bdc54728a97cf1c5c8"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "98dc99e7346ebc21e1a368ce6b3a27615edd96fc78eac9de8a4345da6c049010"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.x86_64-linux-musl.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "48d466489857be3614c359bb4509f5319419507c"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "bdc9193abe42efd8ee6425e97c0a0de3e0282dac422823919c5c639ca8e1c722"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.x86_64-unknown-freebsd14.1.tar.gz"
+[[JpegTurbo-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "8f42135805a2fce85a5ec60e7350e41a950fe74f"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[JpegTurbo-extract_log.download]]
+    sha256 = "c5bf6a207f4ea0ee1e0ed9ed5980d67660ddd68f044c432d30967e2ec8552750"
+    url = "https://github.com/JuliaBinaryWrappers/JpegTurbo_jll.jl/releases/download/JpegTurbo-v3.2.2/JpegTurbo-extract_log.v3.2.2.x86_64-w64-mingw32.tar.gz"
